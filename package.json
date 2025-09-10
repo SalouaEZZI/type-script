@@ -1,0 +1,9 @@
+{
+  "name": "typescript",
+  "version": "1.0.0",
+  "main": "car.js",
+  "license": "ISC",
+  "scripts": {
+    "start": "node car.js"
+  }
+}
